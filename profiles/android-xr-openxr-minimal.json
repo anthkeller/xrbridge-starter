@@ -1,0 +1,26 @@
+{
+  "id": "android-xr-openxr-minimal",
+  "description": "Adds Android XR OpenXR manifest support without touching entitlement, DRM, account, IAP, or platform services.",
+  "manifest": {
+    "uses_features": [
+      {
+        "name": "android.software.xr.api.openxr",
+        "required": true
+      }
+    ],
+    "activity_properties": [
+      {
+        "name": "android.window.PROPERTY_XR_ACTIVITY_START_MODE",
+        "value": "XR_ACTIVITY_START_MODE_FULL_SPACE_UNMANAGED"
+      }
+    ]
+  },
+  "blocked_categories": [
+    "entitlement",
+    "DRM",
+    "Meta account identity",
+    "Meta IAP",
+    "Meta social APIs",
+    "cloud save"
+  ]
+}
